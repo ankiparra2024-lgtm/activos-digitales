@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-01",
+  "categories": [
+    {
+      "id": "inteligencia-artificial",
+      "title": "Inteligencia artificial",
+      "path": "inteligencia-artificial/"
+    },
+    {
+      "id": "medicina",
+      "title": "Medicina y carrera internacional",
+      "path": "medicina/"
+    },
+    {
+      "id": "anatomia",
+      "title": "Anatomía",
+      "path": "anatomia/"
+    },
+    {
+      "id": "historia-de-la-medicina",
+      "title": "Historia de la medicina",
+      "path": "historia-de-la-medicina/"
+    },
+    {
+      "id": "medicina-intercultural",
+      "title": "Medicina intercultural",
+      "path": "medicina-intercultural/"
+    },
+    {
+      "id": "cerebro-digital",
+      "title": "Cerebro digital",
+      "path": "cerebro-digital/"
+    },
+    {
+      "id": "aplicaciones",
+      "title": "Aplicaciones educativas",
+      "path": "aplicaciones/"
+    },
+    {
+      "id": "publicaciones",
+      "title": "Publicaciones",
+      "path": "publicaciones/"
+    }
+  ],
+  "assets": []
+}

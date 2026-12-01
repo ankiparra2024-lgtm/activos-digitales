@@ -1,0 +1,15 @@
+# Título del activo
+- ID:
+- Versión:
+- Fecha:
+- Autoría:
+- Descripción y público:
+- Formato y enlace:
+- Fuentes y referencias:
+- Licencia o condiciones de uso:
+- Dependencias y derechos de terceros:
+- Revisión de privacidad:
+- Pruebas realizadas:
+- Autorización de publicación (registrar sin datos privados):
+- Aviso educativo, cuando corresponda:
+- Historial de cambios:

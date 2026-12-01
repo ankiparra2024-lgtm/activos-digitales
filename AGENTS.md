@@ -1,0 +1,3 @@
+# Reglas de publicación
+Este repositorio es público. Solo almacenar activos expresamente autorizados para difusión, revisados y con derechos de uso claros. No importar repositorios privados completos, borradores, datos de participantes, credenciales, registros de pacientes, enlaces privados ni notas personales. No crear ni publicar recursos sin aprobación específica del titular.
+Mantener catálogo Markdown y JSON coherentes; IDs estables y versiones. Diferenciar código, contenido y licencias de terceros. No declarar que existe un archivo o despliegue sin verificarlo. Usar fuentes primarias y aviso educativo para contenidos médicos. Probar los enlaces y revisar el diff antes de publicar. Los proyectos en desarrollo no se registran como activos disponibles.
