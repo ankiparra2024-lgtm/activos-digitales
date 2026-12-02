@@ -16,3 +16,6 @@ Consulta [CATALOGO.md](CATALOGO.md) y [catalogo.json](catalogo.json). Por ahora 
 - [Publicaciones](publicaciones/README.md)
 
 Cada recurso publicado tendrá ficha con versión, autoría, fecha, fuente, licencia o condiciones de uso y enlace verificable. El contenido educativo médico no sustituye atención profesional. No se concede una licencia general de reutilización del repositorio; consultar las condiciones explícitas de cada recurso. No incluir datos personales, credenciales ni materiales de terceros sin permiso.
+
+## Validación local del catálogo
+`python scripts/validar_catalogo.py` (Python 3, biblioteca estándar, sin red). Revisa formato, IDs, categorías, referencias y campos obligatorios. El catálogo vacío es un estado inicial válido. Cada ficha futura debe contar con permiso específico de publicación, comprobación humana de licencia y enlace.

@@ -12,3 +12,6 @@ Estado: inicializado el 2026-12-01. **No hay activos registrados como publicados
 - [Publicaciones](publicaciones/README.md)
 
 Fuente estructurada: [catalogo.json](catalogo.json). Cada incorporación requiere revisión de calidad, privacidad, autoría y permiso de publicación.
+
+## Incorporación de recursos
+Solo se registran recursos publicados y autorizados. Para preparar una ficha, usar [plantilla](plantillas/FICHA-ACTIVO.md), mantener su registro en `catalogo.json` y verificarlo con `python scripts/validar_catalogo.py`. No declarar materiales en preparación como disponibles. El validador no visita los destinos.

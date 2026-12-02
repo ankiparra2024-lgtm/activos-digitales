@@ -1,0 +1,12 @@
+{
+  "id": "identificador-unico",
+  "category": "aplicaciones",
+  "title": "Título del recurso aprobado",
+  "version": "1.0.0",
+  "author": "Autoría confirmada",
+  "date": "AAAA-MM-DD",
+  "source": "Fuente o procedencia verificada",
+  "license": "Condiciones de uso explícitas",
+  "url": "https://example.org/recurso",
+  "status": "published"
+}
